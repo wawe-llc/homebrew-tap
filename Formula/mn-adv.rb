@@ -1,24 +1,24 @@
 class MnAdv < Formula
   desc "Mongolian Wind Ch.1-2 Demo powered by the Rust/Bevy mn-adv ADV engine"
   homepage "https://github.com/wawe-llc/mn-adv"
-  version "0.1.0"
+  version "0.2.0"
   license all_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/wawe-llc/mn-adv/releases/download/v#{version}/mn-adv-v#{version}-macos-aarch64.tar.gz"
-      sha256 "cf97a8ab63f5af38b67f9aef6566b8a33ba906ff345ca7cf09f908caed0666b2"
+      sha256 "3f168a4db6d6853e53771025faf1b0802b3e95fe8e70a1b401398d89efe37d30"
     end
     on_intel do
       url "https://github.com/wawe-llc/mn-adv/releases/download/v#{version}/mn-adv-v#{version}-macos-x86_64.tar.gz"
-      sha256 "8b9569956dba58e2727d2112c803709ccbe8834cc3708c55867788611710caca"
+      sha256 "3d389125bbb9c6052e26c484a84b484fc43bd8aad0700c9c54e098b47feca3a0"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/wawe-llc/mn-adv/releases/download/v#{version}/mn-adv-v#{version}-linux-x86_64.tar.gz"
-      sha256 "0355116d5fb033ac51d34052d776d77a17855f48fb8674c5c6454d00a34bac20"
+      sha256 "c092f9ccf03e89dfb474e4f769d74b354a24371c1e404b9a0777677d636d8d36"
     end
   end
 
